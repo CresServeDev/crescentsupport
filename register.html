@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="assets/css/sal.css">
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/auth.css">
 </head>
 
 <body>
@@ -73,13 +74,16 @@
                                 </a>
                             </div>
                             <span class="divider">or</span>
-                            <form action="#" class="login__form">
+                            <form id="registerForm" class="login__form" novalidate>
                                 <div class="form__grp">
-                                    <input type="email" placeholder="Your email">
+                                    <input type="email" name="email" placeholder="Your email" autocomplete="email" required>
+                                </div>
+                                <div class="form__grp">
+                                    <input type="password" name="password" placeholder="Choose a password" autocomplete="new-password" required>
                                 </div>
                                 <div class="account__check">
                                     <div class="account__check-remember">
-                                        <input type="checkbox" class="form-check-input" value="" id="terms-check">
+                                        <input type="checkbox" class="form-check-input" name="terms" value="accepted" id="terms-check">
                                         <label for="terms-check" class="form-check-label">I read and accept the <a href="contact.html">terms of use</a></label>
                                     </div>
                                 </div>
@@ -118,6 +122,9 @@
     <script src="assets/js/ajax-form.js"></script>
     <script src="assets/js/sal.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/supabase-config.js"></script>
+    <script src="assets/js/auth.js"></script>
 </body>
 
 </html>

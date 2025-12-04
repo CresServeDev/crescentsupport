@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="assets/css/sal.css">
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/auth.css">
 </head>
 
 <body>
@@ -60,14 +61,14 @@
                     <div class="col-md-6">
                         <div class="login__form-wrap">
                             <h2 class="title">Reset password</h2>
-                            <form action="#" class="login__form">
+                            <form id="resetForm" class="login__form" novalidate>
                                 <div class="form__grp">
-                                    <input type="email" placeholder="Your email">
+                                    <input type="email" name="email" placeholder="Your email" autocomplete="email" required>
                                 </div>
                                 <div class="account__check">
                                     <div class="account__check-remember">
-                                        <input type="checkbox" class="form-check-input" value="" id="terms-check">
-                                        <label for="terms-check" class="form-check-label">I'm not a robot.</label>
+                                        <input type="checkbox" class="form-check-input" name="notRobot" value="true" id="robot-check">
+                                        <label for="robot-check" class="form-check-label">I'm not a robot.</label>
                                     </div>
                                 </div>
                                 <button type="submit" class="tg-btn tg-btn-three">Reset my password
@@ -105,6 +106,9 @@
     <script src="assets/js/ajax-form.js"></script>
     <script src="assets/js/sal.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/supabase-config.js"></script>
+    <script src="assets/js/auth.js"></script>
 </body>
 
 </html>
